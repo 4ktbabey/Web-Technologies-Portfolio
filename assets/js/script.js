@@ -1,5 +1,5 @@
 
-/* jshint esversion: 6 */
+/* jshint esversion: 8 */
 
 // Contact form
 const contactForm = document.querySelector("#contactForm");
@@ -88,3 +88,4 @@ if (sampleForm) {
         }
     });
 }
+
