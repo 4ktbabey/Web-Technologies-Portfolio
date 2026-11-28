@@ -13,8 +13,9 @@ if (contactForm) {
         const message = document.querySelector("#message").value.trim();
         const result = document.querySelector("#formResult");
 
-        const namePattern = /^[A-Za-z\s'-]{2,50}$/;
+        const namePattern = /^[A-Za-z\s]{2,}$/;
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const messagePattern = /^[A-Za-z0-9\s.,!?'"()-]{10,}$/;
 
         if (!namePattern.test(name)) {
             result.textContent = "Please enter a valid name.";
@@ -22,8 +23,8 @@ if (contactForm) {
         } else if (!emailPattern.test(email)) {
             result.textContent = "Please enter a valid email.";
             result.className = "error";
-        } else if (message.length < 10) {
-            result.textContent = "Message must be at least 10 characters.";
+        } else if (!messagePattern.test(message)) {
+            result.textContent = "Please enter a valid message with at least 10 characters.";
             result.className = "error";
         } else {
             result.textContent = "Your details passed validation.";
@@ -33,7 +34,7 @@ if (contactForm) {
     });
 }
 
-// API Ninjas sample project
+// API Ninjas
 const sampleForm = document.querySelector("#sampleForm");
 
 if (sampleForm) {
@@ -88,4 +89,3 @@ if (sampleForm) {
         }
     });
 }
-
