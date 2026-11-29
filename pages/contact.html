@@ -6,49 +6,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | My Portfolio</title>
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
     <script src="../assets/js/script.js" defer></script>
 </head>
-<body>
+<body class="bg-gray-100 text-gray-800">
 
-    <header>
-        <h1>My Portfolio</h1>
+    <header class="bg-slate-800 text-white text-center px-5 py-6">
+        <h1 class="text-3xl font-bold mb-4">My Portfolio</h1>
         <nav>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="sample-project.html">Sample Project</a></li>
-                <li><a href="contact.html">Contact</a></li>
+            <ul class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6 list-none">
+                <li><a class="hover:text-sky-400 font-bold" href="../index.html">Home</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="about.html">About</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="resume.html">Resume</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="projects.html">Projects</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="sample-project.html">Sample Project</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-    <section>
-        <h2>Contact Me</h2>
-        <p>Use the form below to get in touch.</p>
+    <main class="max-w-6xl mx-auto my-8 px-4">
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">Contact Me</h2>
+            <p>Use the form below to get in touch.</p>
 
-        <div class="form-wrapper">
-            <form id="contactForm">
-                <label for="name">Name</label>
-                <input type="text" id="name" required>
+            <div class="flex justify-center">
+                <form id="contactForm" class="flex flex-col gap-3 w-full max-w-lg my-6 p-6 bg-slate-200 border border-slate-300 rounded-lg shadow-sm">
+                    <label for="name" class="font-bold">Name</label>
+                    <input class="w-full p-3 border border-slate-300 rounded" type="text" id="name" required>
 
-                <label for="email">Email</label>
-                <input type="email" id="email" required>
+                    <label for="email" class="font-bold">Email</label>
+                    <input class="w-full p-3 border border-slate-300 rounded" type="email" id="email" required>
 
-                <label for="message">Message</label>
-                <textarea id="message" required></textarea>
+                    <label for="message" class="font-bold">Message</label>
+                    <textarea class="w-full p-3 border border-slate-300 rounded min-h-32" id="message" required></textarea>
 
-                <button type="submit">Send Message</button>
-            </form>
-        </div>
+                    <button class="bg-sky-600 text-white p-3 rounded hover:bg-sky-700" type="submit">Send Message</button>
+                </form>
+            </div>
 
-        <p id="formResult"></p>
-    </section>
+            <p id="formResult"></p>
+        </section>
     </main>
 
-    <footer>
+    <footer class="bg-slate-800 text-white text-center p-5">
         <p>&copy; 2026 My Portfolio</p>
     </footer>
 

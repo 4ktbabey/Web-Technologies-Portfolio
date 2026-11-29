@@ -6,49 +6,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Resume | My Portfolio</title>
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body>
+<body class="bg-gray-100 text-gray-800">
 
-    <header>
-        <h1>My Portfolio</h1>
+    <header class="bg-slate-800 text-white text-center px-5 py-6">
+        <h1 class="text-3xl font-bold mb-4">My Portfolio</h1>
         <nav>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="sample-project.html">Sample Project</a></li>
-                <li><a href="contact.html">Contact</a></li>
+            <ul class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6 list-none">
+                <li><a class="hover:text-sky-400 font-bold" href="../index.html">Home</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="about.html">About</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="resume.html">Resume</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="projects.html">Projects</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="sample-project.html">Sample Project</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>My Resume</h2>
+    <main class="max-w-6xl mx-auto my-8 px-4">
+
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">My Resume</h2>
             <p>My education, work experience and skills are listed below.</p>
         </section>
 
-        <section>
-            <h2>Work Experience</h2>
-            <h3>Guzman y Gomez</h3>
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">Work Experience</h2>
+            <h3 class="text-xl font-bold text-slate-800 mb-2">Guzman y Gomez</h3>
             <p>Casual Team Member</p>
-            <ul>
+            <ul class="list-disc pl-6 space-y-2">
                 <li>Provided customer service.</li>
                 <li>Worked as part of a team.</li>
                 <li>Followed workplace safety and cleaning procedures.</li>
             </ul>
         </section>
 
-        <section>
-            <h2>Education</h2>
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">Education</h2>
             <p>Certificate IV in Information Technology (Programming)</p>
             <p>North Metropolitan TAFE</p>
         </section>
 
-        <section>
-            <h2>Skills</h2>
-            <ul>
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">Skills</h2>
+            <ul class="list-disc pl-6 space-y-2">
                 <li>HTML and CSS</li>
                 <li>JavaScript</li>
                 <li>C# programming</li>
@@ -56,9 +58,10 @@
                 <li>Teamwork and communication</li>
             </ul>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="bg-slate-800 text-white text-center p-5">
         <p>&copy; 2026 My Portfolio</p>
     </footer>
 

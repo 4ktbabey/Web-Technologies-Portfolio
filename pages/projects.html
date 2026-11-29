@@ -6,53 +6,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | My Portfolio</title>
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body>
+<body class="bg-gray-100 text-gray-800">
 
-    <header>
-        <h1>My Portfolio</h1>
+    <header class="bg-slate-800 text-white text-center px-5 py-6">
+        <h1 class="text-3xl font-bold mb-4">My Portfolio</h1>
         <nav>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="sample-project.html">Sample Project</a></li>
-                <li><a href="contact.html">Contact</a></li>
+            <ul class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6 list-none">
+                <li><a class="hover:text-sky-400 font-bold" href="../index.html">Home</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="about.html">About</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="resume.html">Resume</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="projects.html">Projects</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="sample-project.html">Sample Project</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>My Projects</h2>
+    <main class="max-w-6xl mx-auto my-8 px-4">
+
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">My Projects</h2>
             <p>Here are some projects I have worked on during my studies.</p>
         </section>
 
-        <div class="project-grid">
-            <article class="project-card">
-                <h3>Task Manager</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <article class="bg-slate-200 p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Task Manager</h3>
                 <p>A Python project that helps users organise and manage tasks.</p>
             </article>
 
-            <article class="project-card">
-                <h3>Weather App</h3>
+            <article class="bg-slate-200 p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Weather App</h3>
                 <p>A C# mobile application that displays weather information.</p>
             </article>
 
-            <article class="project-card">
-                <h3>Web Portfolio</h3>
+            <article class="bg-slate-200 p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Web Portfolio</h3>
                 <p>A website created using HTML, CSS and JavaScript.</p>
             </article>
 
-            <article class="project-card">
-                <h3>Programming Projects</h3>
+            <article class="bg-slate-200 p-6 rounded-lg shadow-sm">
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Programming Projects</h3>
                 <p>Different programming tasks completed during my studies.</p>
             </article>
         </div>
+
     </main>
 
-    <footer>
+    <footer class="bg-slate-800 text-white text-center p-5">
         <p>&copy; 2026 My Portfolio</p>
     </footer>
 

@@ -6,60 +6,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | My Portfolio</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/site.css">
     <script src="assets/js/script.js" defer></script>
 </head>
-<body>
+<body class="bg-gray-100 text-gray-800">
 
-    <header>
-        <h1>My Portfolio</h1>
+    <header class="bg-slate-800 text-white text-center px-5 py-6">
+        <h1 class="text-3xl font-bold mb-4">My Portfolio</h1>
+
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="pages/about.html">About</a></li>
-                <li><a href="pages/resume.html">Resume</a></li>
-                <li><a href="pages/projects.html">Projects</a></li>
-                <li><a href="pages/sample-project.html">Sample Project</a></li>
-                <li><a href="pages/contact.html">Contact</a></li>
+            <ul class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6 list-none">
+                <li><a class="hover:text-sky-400 font-bold" href="index.html">Home</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="pages/about.html">About</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="pages/resume.html">Resume</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="pages/projects.html">Projects</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="pages/sample-project.html">Sample Project</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="pages/contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section class="hero">
-            <h2>Welcome to My Portfolio</h2>
-            <p>Hello! I'm an IT student learning programming and web development.</p>
-            <a class="button" href="pages/projects.html">View My Projects</a>
+    <main class="max-w-6xl mx-auto my-8 px-4">
+
+        <section class="bg-slate-200 text-center py-16 px-6 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-3xl font-bold text-slate-800 mb-4">Welcome to My Portfolio</h2>
+            <p class="mb-5">Hello! I'm an IT student learning programming and web development.</p>
+            <a class="inline-block bg-sky-600 text-white px-5 py-3 rounded hover:bg-sky-700" href="pages/projects.html">View My Projects</a>
         </section>
 
-        <section class="about-preview">
-            <h2>About Me</h2>
-            <p>I'm studying Information Technology and developing my skills in HTML, CSS, JavaScript and programming.</p>
-            <a href="pages/about.html">Learn More</a>
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">About Me</h2>
+            <p class="mb-4">I'm studying Information Technology and developing my skills in HTML, CSS, JavaScript and programming.</p>
+            <a class="text-sky-700 font-bold hover:underline" href="pages/about.html">Learn More</a>
         </section>
 
-        <section class="featured-projects">
-            <h2>Featured Projects</h2>
-            <div class="project-grid">
-                <article class="project-card">
-                    <h3>Task Manager</h3>
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-5">Featured Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
+                <article class="bg-slate-200 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Task Manager</h3>
                     <p>A project designed to organise and manage tasks.</p>
                 </article>
 
-                <article class="project-card">
-                    <h3>Weather App</h3>
+                <article class="bg-slate-200 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Weather App</h3>
                     <p>A mobile application that displays weather information.</p>
                 </article>
 
-                <article class="project-card">
-                    <h3>Web Portfolio</h3>
+                <article class="bg-slate-200 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-slate-800 mb-3">Web Portfolio</h3>
                     <p>A website showcasing my skills and work.</p>
                 </article>
             </div>
-            <a href="pages/projects.html">View All Projects</a>
+
+            <a class="text-sky-700 font-bold hover:underline" href="pages/projects.html">View All Projects</a>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="bg-slate-800 text-white text-center p-5">
         <p>&copy; 2026 My Portfolio</p>
     </footer>
 

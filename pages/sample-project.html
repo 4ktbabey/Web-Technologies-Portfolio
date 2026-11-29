@@ -6,53 +6,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sample Project | My Portfolio</title>
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/site.css">
     <script src="../assets/js/script.js" defer></script>
 </head>
-<body>
+<body class="bg-gray-100 text-gray-800">
 
-    <header>
-        <h1>My Portfolio</h1>
+    <header class="bg-slate-800 text-white text-center px-5 py-6">
+        <h1 class="text-3xl font-bold mb-4">My Portfolio</h1>
         <nav>
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="sample-project.html">Sample Project</a></li>
-                <li><a href="contact.html">Contact</a></li>
+            <ul class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6 list-none">
+                <li><a class="hover:text-sky-400 font-bold" href="../index.html">Home</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="about.html">About</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="resume.html">Resume</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="projects.html">Projects</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="sample-project.html">Sample Project</a></li>
+                <li><a class="hover:text-sky-400 font-bold" href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <section>
-            <h2>API Sample Project</h2>
+    <main class="max-w-6xl mx-auto my-8 px-4">
+        <section class="bg-white p-8 mb-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-800 mb-4">API Sample Project</h2>
             <p>This page uses the API Ninjas Dictionary and Quotes APIs.</p>
 
-            <div class="form-wrapper">
-                <form id="sampleForm">
-                    <label for="apiKey">API Key</label>
-                    <input type="password" id="apiKey" required>
+            <div class="flex justify-center">
+                <form id="sampleForm" class="flex flex-col gap-3 w-full max-w-lg my-6 p-6 bg-slate-200 border border-slate-300 rounded-lg shadow-sm">
+                    <label for="apiKey" class="font-bold">API Key</label>
+                    <input class="w-full p-3 border border-slate-300 rounded" type="password" id="apiKey" required>
 
-                    <label for="apiType">Choose an API</label>
-                    <select id="apiType">
+                    <label for="apiType" class="font-bold">Choose an API</label>
+                    <select class="w-full p-3 border border-slate-300 rounded" id="apiType">
                         <option value="dictionary">Dictionary</option>
                         <option value="quotes">Quotes</option>
                     </select>
 
-                    <label for="searchInput">Enter a word or category</label>
-                    <input type="text" id="searchInput" placeholder="Example: hello or happiness" required>
+                    <label for="searchInput" class="font-bold">Enter a word or category</label>
+                    <input class="w-full p-3 border border-slate-300 rounded" type="text" id="searchInput" placeholder="Example: hello or happiness" required>
 
-                    <button type="submit">Get Results</button>
+                    <button class="bg-sky-600 text-white p-3 rounded hover:bg-sky-700" type="submit">Get Results</button>
                 </form>
             </div>
 
-            <h3>Results</h3>
+            <h3 class="text-xl font-bold text-slate-800 mb-3">Results</h3>
             <p id="sampleResult"></p>
         </section>
     </main>
 
-    <footer>
+    <footer class="bg-slate-800 text-white text-center p-5">
         <p>&copy; 2026 My Portfolio</p>
     </footer>
 
