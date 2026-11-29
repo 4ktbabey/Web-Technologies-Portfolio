@@ -1,10 +1,11 @@
+
 # Web Technologies Portfolio
 
 ## Project Overview
 
 This project is a personal portfolio website created for my Certificate IV in Information Technology (Programming).
 
-The website will showcase my coding skills, projects and work completed during my studies.
+The website showcases my coding skills, projects and work completed during my studies.
 
 ## Website Pages
 
@@ -29,6 +30,23 @@ The website will showcase my coding skills, projects and work completed during m
 - `evidence/` – Assessment screenshots and evidence.
 - `pages/` – Website pages.
 - `projects/` – Sample project files.
+- `src/` – Tailwind input CSS file.
+- `index.html` – Home page.
+- `tailwind.config.js` – Tailwind configuration.
+- `package.json` – Project dependencies and scripts.
+- `package-lock.json` – Dependency version information.
+
+## Tailwind CSS
+
+Tailwind CSS is used to style all six website pages with utility classes.
+
+The Tailwind input file is located at `src/input.css`, and the generated CSS file is saved at `assets/css/site.css`.
+
+To rebuild the CSS during development, run:
+
+```bash
+npx tailwindcss -i ./src/input.css -o ./assets/css/site.css --watch
+```
 
 ## Website Colour Palette
 
